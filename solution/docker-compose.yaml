@@ -11,7 +11,7 @@ services:
       - redis
 
   redis:
-    image: mirror.gcr.io/redis:8
+    image: mirror.gcr.io/redis:8@sha256:e490f9a6ba3361161b216cfd6f2fc4126c6e41d63b4c3611fb36dd3f14757030
     ports:
       - 6379:6379
     volumes:
