@@ -1,4 +1,4 @@
-FROM public.ecr.aws/docker/library/golang:1.26-alpine AS build
+FROM public.ecr.aws/docker/library/golang:1.27-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS build
 
 WORKDIR /app
 
